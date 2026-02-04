@@ -20,7 +20,211 @@
 }
 
 body {
-  background: var(--background);
+  /* background-color:#0a0714 !important; */
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+header {
+  background-color: #000 !important;
+  backdrop-filter: blur(10px);
+}
+.padding_mobile{
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.emailbox {
+  border-radius: 8px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 126px;
+  margin-bottom: 30px;
+}
+.bluebg1 {
+  background: #7d5cfc;
+}
+.bluebg2 {
+  background: #5cbefc;
+}
+.bluebg3 {
+  background: #f18c83;
+}
+.emailbox p {
+  color: #000000;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 22px;
+}
+.emailbox a {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 24px;
+}
+.adressss {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+}
+.emailiconbox img {
+  width: 90px;
+  height: 100%;
+}
+
+.contact_heading {
+  font-size: 62px;
+  font-weight: 800;
+  color: #fff;
+  font-family: "Playfair Display" !important;
+  text-align: center;
+  margin-bottom: 0 !important;
+}
+.getin {
+  color: #f3ab73;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.breakdown {
+  color: #fff;
+  background: linear-gradient(to right, rgb(117, 87, 237) 0%, rgb(117, 87, 237) 100%, rgb(44, 46, 47) 34%, rgb(64, 65, 66) 100%);
+  box-shadow: 0px 1px 0px 0px rgba(255, 255, 255, 0.30), 0px 2px 3px 0px rgb(255 255 255 / 50%) inset;
+  font-size: 11px !important;
+  padding: 3px 15px;
+  border-radius: 20px;
+}
+.MuiSlider-rail{
+  background: #444 !important;
+  box-shadow: 0px 1px 0px 0px rgba(255, 255, 255, 0.30), 0px 2px 3px 0px rgb(255 255 255 / 50%) inset;
+}
+.checkboxx{
+  width: 20px !important;
+  height: 20px !important;
+  border: 1px solid #3b3d3d !important;
+  border-radius: 4px;
+  box-shadow: 0px 1px 0px 0px rgba(255, 255, 255, 0.30), 0px 2px 3px 0px rgba(0, 0, 0, 0.50) inset;
+}
+.preview_content h1{
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000;
+}
+.preview_content h2{
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+}
+.preview_content h3{
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+}
+.preview_content h4{
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+} 
+.preview_content h5{
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+}
+.preview_content h6{
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000;
+}
+.preview_content p{
+  font-size: 16px;
+  font-weight: 400;
+  color: #000000;
+}
+.preview_content ul{
+  list-style-type: disc;
+  margin-left: 20px;
+}
+.preview_content ul li{
+  margin-bottom: 0;
+}
+.preview_content ol{
+  list-style-type: decimal;
+  margin-left: 20px;
+} 
+.preview_content ol li{
+  margin-bottom: 0;
+}
+.preview_content a{
+  color: #000000;
+  text-decoration: underline;
+}
+
+.preview_content img{
+  max-width: 100%;
+  height: auto;
+}
+.preview_content blockquote{
+  border-left: 4px solid #ccc;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-style: italic;
+}     
+.preview_content pre{
+  background-color: #f8f8f8;
+  padding: 10px;
+  border-radius: 5px;
+}
+.preview_content code{
+  background-color: #f8f8f8;
+  padding: 2px 5px;
+  border-radius: 3px;
+}
+
+.preview_content table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.preview_content table th,
+.preview_content table td{
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+.preview_content img{
+  max-width: 100%;
+  height: auto;
+}
+.preview_content img{
+  max-width: 100%;
+  height: auto;
+}   
+.blog_title{
+  font-size: 24px !important;
+  font-weight: 600 !important;
+}
+.newbtton {
+  background: #7C5CFC;
+  padding: 2px 22px;
+  display: inline-block;
+  font-weight: 600;
+  border-radius: 30px;
+  color: white;
+  position: relative;
+  font-size: 16px;
+  transition: all 0.5s ease;
+  line-height: 40px;
+  text-align: center;
+}
+.newbtton:hover {
+  background: #5639cc;
+  color: #fff;
+  transition: all 0.5s ease;
 }
