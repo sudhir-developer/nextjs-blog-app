@@ -159,7 +159,7 @@ const HomeBanner = () => {
           <Grid container spacing={2}>
             <Grid size={{ xs: 12, md: 12 }}>
             <Box className="desktop_view">
-            <Box className="netbg">
+            {/* <Box className="netbg">
                <Box className="mql_outer">
                   <Typography variant="h1" className="newHeading">AI Marketing Co-Pilot</Typography>
                   <Box className="aroq">
@@ -174,10 +174,10 @@ const HomeBanner = () => {
                   <span className="fullwidth"> Engage,
                      interact, and convert visitors with our relentless </span>AI agents, working 24X7.
                </Typography>
-               </Box>
+               </Box> */}
             </Box>
             <Box className="btn_container">
-            <a href="#" className="newbtton">Book a Demo</a>
+            <a href="#" className="newbtton">Contact</a>
             </Box>
             </Grid>
           </Grid>
@@ -190,7 +190,7 @@ const HomeBanner = () => {
                 <Box className="borderContainer border-container" style={{background: "linear-gradient(150deg, rgb(108, 83, 237), rgb(30, 28, 65), rgb(30, 28, 65), rgb(30, 28, 65), rgb(30, 28, 65), rgb(30, 28, 65), rgb(108, 83, 237))"}}>
                     <Box className="glowing-box firstboxx">
                         <Box className="inerglow">
-                            <Box id="video_padding" className="audio-control videoo_box">
+                            {/* <Box id="video_padding" className="audio-control videoo_box">
                                 <Box className="video_box">
                                     <div style={{ position: 'relative', width: '100%' }}>
                                       <video
@@ -233,7 +233,7 @@ const HomeBanner = () => {
                                     
                                     
                                 </Box>
-                            </Box>
+                            </Box> */}
                         </Box>
                     </Box>
                 </Box>

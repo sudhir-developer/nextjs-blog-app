@@ -167,8 +167,8 @@ export default function Header() {
                 '&:hover': { opacity: 0.8 }
               }}
             >
-              <Box component="img" src="/w-logo.svg" alt="Wyzard Logo" sx={{ height: 32, mr: 1 }} />
-              Wyzard
+              {/* <Box component="img" src="/w-logo.svg" alt="Wyzard Logo" sx={{ height: 32, mr: 1 }} /> */}
+              Logo
             </Typography>
           </Link>
           
@@ -474,7 +474,8 @@ export default function Header() {
           }}
         >
           <Box sx={{ display: 'flex', alignItems: 'center', p: 1 }}>
-            <Box component="img" src="/w-logo.svg" alt="Wyzard Logo" sx={{ height: 24, mr: 1 }} />
+            Logo
+            {/* <Box component="img" src="/w-logo.svg" alt="Wyzard Logo" sx={{ height: 24, mr: 1 }} /> */}
             <Typography variant="subtitle1">Menu</Typography>
           </Box>
           <IconButton onClick={handleDrawerToggle} sx={{ color: 'white' }}>

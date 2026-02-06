@@ -189,7 +189,7 @@ export default function AboutUsPage() {
         <Box sx={{ my: 6 }}>
           <Box sx={{ textAlign: 'center', mb: 6 }}>
             <Typography variant="h3" component="h1" gutterBottom fontWeight="bold">
-              About Wyzard
+              About Us
             </Typography>
             {isLoggedIn && user ? (
               <Typography variant="h5" color="primary" gutterBottom>

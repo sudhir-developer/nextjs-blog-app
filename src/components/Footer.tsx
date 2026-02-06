@@ -17,7 +17,7 @@ export default function Footer() {
         <Typography variant="body2" color="text.secondary" align="center">
           {'© '}
           {new Date().getFullYear()}
-          {' All rights reserved 2025, Nexura Pvt Ltd.'}
+          {' All rights reserved'}
         </Typography>
       </Container>
     </Box>

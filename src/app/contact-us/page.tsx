@@ -225,8 +225,8 @@ export default function ContactUs() {
                             minHeight: { md: '500px' }
                         }}>
                             <Box sx={{ height: '100%', width: '100%', position: 'relative' }}>
-                                <iframe
-                                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14025.282571646065!2d77.0873737!3d28.4999992!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d194823e055d7%3A0x81fe086c24cb20bc!2sDLF%20Cybercity%20Gurugram!5e0!3m2!1sen!2sin!4v1742376940520!5m2!1sen!2sin"
+                               
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112178.64480204455!2d77.40182545!3d28.5222018!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a43173357b%3A0x37ffce30c87cc03f!2sNoida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1770372380881!5m2!1sen!2sin"
                                     style={{
                                         position: 'absolute',
                                         top: 0,
@@ -362,7 +362,7 @@ export default function ContactUs() {
                                         <Typography variant="body1" gutterBottom>
                                             Email us at:
                                         </Typography>
-                                        <a href="mailto:info@wyzard.ai">info@wyzard.ai</a>
+                                        <a href="mailto:info@gmail.com">info@gmail.com</a>
                                     </div>
                                 </Box>
                             </Grid>
